@@ -1,157 +1,61 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wishday — Account Deletion</title>
-<style>
-  :root { --fg:#1f2328; --muted:#57606a; --line:#d0d7de; --bg:#ffffff; --accent:#0969da; }
-  @media (prefers-color-scheme: dark) {
-    :root { --fg:#e6edf3; --muted:#9198a1; --line:#30363d; --bg:#0d1117; --accent:#4493f8; }
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin:0; background:var(--bg); color:var(--fg);
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    line-height:1.65; font-size:16px;
-  }
-  main { max-width:760px; margin:0 auto; padding:48px 20px 80px; }
-  h1 { font-size:1.9rem; line-height:1.25; margin:0 0 8px; }
-  h2 { font-size:1.25rem; margin:36px 0 10px; padding-bottom:6px; border-bottom:1px solid var(--line); }
-  p, li { color:var(--fg); }
-  .updated { color:var(--muted); font-size:.9rem; margin:0 0 28px; }
-  ul, ol { padding-left:22px; }
-  li { margin:6px 0; }
-  a { color:var(--accent); }
-  code {
-    background:rgba(127,127,127,.15); padding:2px 6px; border-radius:5px;
-    font-size:.9em; font-family:ui-monospace,SFMono-Regular,Consolas,monospace;
-  }
-  .callout {
-    border-left:4px solid var(--accent); background:rgba(9,105,218,.07);
-    padding:14px 18px; border-radius:0 6px 6px 0; margin:20px 0;
-  }
-  table { width:100%; border-collapse:collapse; margin:16px 0; font-size:.95rem; }
-  th, td { text-align:left; padding:10px 12px; border:1px solid var(--line); vertical-align:top; }
-  th { background:rgba(127,127,127,.08); font-weight:600; }
-  footer { margin-top:52px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:.875rem; }
-</style>
-</head>
-<body>
-<main>
+# Wishday — Account Deletion
 
-  <h1>Wishday — Account Deletion</h1>
-  <p class="updated">Last updated: <strong>[Month DD, YYYY]</strong></p>
+_Last updated: [Month DD, YYYY]_
 
-  <p>
-    This page explains how to delete your <strong>Wishday</strong> account and the data associated with it.
-    You can do this yourself inside the app, or by contacting us if you no longer have the app installed.
-  </p>
+This page explains how to delete your **Wishday** account and the data associated with it. You can do this yourself inside the app, or by contacting us if you no longer have the app installed.
 
-  <div class="callout">
-    <strong>Summary:</strong> Deleting your account permanently removes your profile, birthdays, wishlists,
-    friend connections and gift claims. Profile photos are stored only on your device and were never on our
-    servers. Deletion cannot be undone.
-  </div>
+> **Summary:** Deleting your account permanently removes your profile, birthdays, wishlists, friend connections and gift claims. Profile photos are stored only on your device and were never on our servers. Deletion cannot be undone.
 
-  <h2>Option 1 — Delete your account in the app (fastest)</h2>
-  <ol>
-    <li>Open the <strong>Wishday</strong> app and sign in.</li>
-    <li>Go to <strong>Settings → [Account] → Delete account</strong>.</li>
-    <li>Read the confirmation screen and confirm the deletion.</li>
-  </ol>
-  <p>
-    Your account is deleted immediately. You will be signed out on all devices and your data is removed from
-    our live database right away.
-  </p>
+## Option 1 — Delete your account in the app (fastest)
 
-  <h2>Option 2 — Request deletion by email (if you can't use the app)</h2>
-  <ol>
-    <li>Send an email from <strong>the email address registered to your Wishday account</strong> to
-        <a href="mailto:[SUPPORT_EMAIL]?subject=Wishday%20Account%20Deletion%20Request">[SUPPORT_EMAIL]</a>.</li>
-    <li>Use the subject line: <code>Wishday Account Deletion Request</code>.</li>
-    <li>We will verify that you own the account and complete the deletion, usually within
-        <strong>7 days</strong> and no later than <strong>30 days</strong>.</li>
-    <li>You will receive a confirmation email once your account has been deleted.</li>
-  </ol>
-  <p>
-    If you cannot email from the registered address, tell us in the message — we may ask you to verify
-    ownership another way before deleting the account.
-  </p>
+1. Open the **Wishday** app and sign in.
+2. Go to **Settings → [Account] → Delete account**.
+3. Read the confirmation screen and confirm the deletion.
 
-  <h2>What data is deleted</h2>
-  <table>
-    <thead>
-      <tr><th>Data</th><th>What happens</th></tr>
-    </thead>
-    <tbody>
-      <tr><td>Account and sign-in identity (email address, user ID)</td><td>Permanently deleted</td></tr>
-      <tr><td>Profile details (display name, phone number, profile settings)</td><td>Permanently deleted</td></tr>
-      <tr><td>Birthdays, events and wedding lists you created</td><td>Permanently deleted</td></tr>
-      <tr><td>Wishlist items and gift details</td><td>Permanently deleted</td></tr>
-      <tr><td>Friend connections and pending friend requests</td><td>Permanently deleted</td></tr>
-      <tr><td>Gift claims you made on other people's lists</td><td>Permanently deleted</td></tr>
-      <tr><td>Device push-notification tokens</td><td>Permanently deleted</td></tr>
-      <tr><td>Activity/presence records</td><td>Permanently deleted</td></tr>
-      <tr><td>Profile photo</td><td>Never uploaded — stored only on your device, removed when you uninstall the app</td></tr>
-    </tbody>
-  </table>
+Your account is deleted immediately. You will be signed out on all devices and your data is removed from our live database right away.
 
-  <h2>What is kept, and for how long</h2>
-  <ul>
-    <li>
-      <strong>Backup copies.</strong> Encrypted database backups may still contain your data for up to
-      <strong>[30] days</strong> after deletion. They are overwritten on our normal backup cycle and are never
-      used for any other purpose.
-    </li>
-    <li>
-      <strong>Legal and abuse-prevention records.</strong> We may retain a minimal record (for example, that an
-      account was deleted and when) if we are legally required to, or to prevent abuse and fraud. This record
-      does not include your wishlist or birthday content.
-    </li>
-    <li>
-      <strong>Aggregated statistics.</strong> Non-identifying counts (such as total number of accounts) may be
-      kept, but these cannot be linked back to you.
-    </li>
-  </ul>
+## Option 2 — Request deletion by email
 
-  <h2>Deleting some data without deleting your account</h2>
-  <p>
-    You do not have to delete your whole account to remove content. Inside the app you can:
-  </p>
-  <ul>
-    <li>Delete individual birthday or event entries.</li>
-    <li>Delete individual wishlist items or an entire wishlist.</li>
-    <li>Remove a friend, which ends their access to your shared list.</li>
-    <li>Remove or change your saved phone number in Settings.</li>
-    <li>Remove your display name or update other profile details.</li>
-  </ul>
+1. Send an email from **the email address registered to your Wishday account** to **[SUPPORT_EMAIL]**.
+2. Use the subject line: `Wishday Account Deletion Request`.
+3. We will verify that you own the account and complete the deletion, usually within **7 days** and no later than **30 days**.
+4. You will receive a confirmation email once your account has been deleted.
 
-  <h2>What happens to other people after you delete</h2>
-  <p>
-    Friends you were connected to will no longer see your birthday or wishlist, and any gift claims tied to
-    your account are removed. Their own accounts and lists are not affected.
-  </p>
+## What data is deleted
 
-  <h2>Important things to know</h2>
-  <ul>
-    <li>Deletion is <strong>permanent and cannot be undone</strong>. We cannot restore your data afterwards.</li>
-    <li>You can create a new Wishday account at any time with the same email address, but it starts empty.</li>
-    <li>Uninstalling the app does <strong>not</strong> delete your account — use one of the options above.</li>
-    <li>Deleting your Wishday account does not affect your Google Account or any other service.</li>
-  </ul>
+| Data | What happens |
+|---|---|
+| Account and sign-in identity (email address, user ID) | Permanently deleted |
+| Profile details (display name, phone number, settings) | Permanently deleted |
+| Birthdays, events and wedding lists you created | Permanently deleted |
+| Wishlist items and gift details | Permanently deleted |
+| Friend connections and pending requests | Permanently deleted |
+| Gift claims you made on other people's lists | Permanently deleted |
+| Device push-notification tokens | Permanently deleted |
+| Activity/presence records | Permanently deleted |
+| Profile photo | Never uploaded — stored only on your device |
 
-  <h2>Contact</h2>
-  <p>
-    Questions about deletion or your data? Email
-    <a href="mailto:[SUPPORT_EMAIL]">[SUPPORT_EMAIL]</a>.
-    See also our <a href="[PRIVACY_PAGE_URL]">Privacy Policy</a>.
-  </p>
+## What is kept, and for how long
 
-  <footer>
-    Wishday · Account Deletion · This page is publicly accessible and does not require the app to be installed.
-  </footer>
+- **Backup copies:** encrypted backups may still contain your data for up to **[30] days**, then are overwritten.
+- **Legal / abuse-prevention records:** a minimal record (that an account was deleted and when) may be kept if legally required. It does not include wishlist or birthday content.
+- **Aggregated statistics:** non-identifying counts only.
 
-</main>
-</body>
-</html>
+## Deleting some data without deleting your account
+
+Inside the app you can delete individual birthdays, wishlist items, friends, or your saved phone number without deleting your account.
+
+## What happens to other people after you delete
+
+Friends will no longer see your birthday or wishlist, and gift claims tied to your account are removed. Their accounts are unaffected.
+
+## Important
+
+- Deletion is **permanent and cannot be undone**.
+- You can create a new account later with the same email, but it starts empty.
+- Uninstalling the app does **not** delete your account.
+- This does not affect your Google Account.
+
+## Contact
+
+Questions? Email **[SUPPORT_EMAIL]**. See also our [Privacy Policy]([PRIVACY_PAGE_URL]).
