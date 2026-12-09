@@ -1,6 +1,6 @@
 # Wishday
 
-Wishday is a social birthday and wishlist tracker. The V3 UI is a [Flet](https://flet.dev) app, with one canonical implementation in `src/wishday`.
+Wishday is a social birthday and wishlist tracker. 
 
 > **Status:** In development · **Platforms:** Android / iOS · **Free with ads, no paywalls**
 
