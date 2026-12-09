@@ -32,5 +32,5 @@ Everything is unlocked for everyone — unlimited birthday and event lists, wedd
 |------|---------|----------|
 | ![Home](wishday/Home.png) | ![Friends](wishday/Friends.png) | ![Wishlist](wishday/wishlist.png) |
 
-*(Replace with your own screenshots, or delete this section until you have them.)*
+
 
