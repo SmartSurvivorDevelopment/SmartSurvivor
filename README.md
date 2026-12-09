@@ -34,36 +34,3 @@ Everything is unlocked for everyone — unlimited birthday and event lists, wedd
 
 *(Replace with your own screenshots, or delete this section until you have them.)*
 
----
-
-## 🛠 Tech stack
-
-- **UI:** Flet (Python)
-- **Backend:** Supabase (Auth, Postgres, Edge Functions)
-- **Notifications:** Firebase Cloud Messaging
-- **Ads:** AdMob via a Flet Flutter extension
-
----
-
-## 📁 Project layout
-
-- `src/wishday/ui.py` — Flet views and interactions
-- `src/wishday/model.py` — UI-independent date parsing, birthday math, storage and business logic
-- `src/wishday/__main__.py` — packaged app entry point
-- `src/wishday/billing.py` — free-only configuration and ads setup
-- `src/wishday/store_service.py` — Flet bridge to the native ads extension
-- `extension/wishday_store/` — Flet Flutter extension wrapping AdMob
-- `tests/` — pytest tests for date logic, storage, ads configuration and migrations
-
-The root `flet_app.py` is a development launcher that points to the packaged `src/wishday` code.
-
----
-
-## 🚀 Running locally
-
-With Flet installed in your environment:
-
-```powershell
-python flet_app.py
-# or
-flet run src/wishday
