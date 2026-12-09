@@ -30,7 +30,7 @@ Everything is unlocked for everyone — unlimited birthday and event lists, wedd
 
 | Home | Friends | Wishlist |
 |------|---------|----------|
-| ![Home](docs/screenshots/home.png) | ![Friends](docs/screenshots/friends.png) | ![Wishlist](docs/screenshots/wishlist.png) |
+| ![Home](wishday/Home.png) | ![Friends](docs/screenshots/friends.png) | ![Wishlist](docs/screenshots/wishlist.png) |
 
 *(Replace with your own screenshots, or delete this section until you have them.)*
 
